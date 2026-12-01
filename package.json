@@ -1,0 +1,15 @@
+{
+  "name": "calculator-campaign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An interactive, server-backed JEE mathematics and calculus campaign.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "animejs": "3.2.2"
+  }
+}
